@@ -1,6 +1,6 @@
 services:
   api:
-    image: madhava-flagship:v1
+    image: madhava-flagship:v2
     container_name: flagship-api
     ports:
       - "8000:8000"
