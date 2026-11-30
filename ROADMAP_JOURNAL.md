@@ -1,48 +1,24 @@
-# 🏛️ THE STACKED LINUX, CLOUD & AI INFRASTRUCTURE BLUEPRINT (v14.0 — In-Depth Mastery Edition)
+# 🏛️ THE FINAL LOCKED ARCHITECT ROADMAP (v15.0 — 30-DAY EXECUTION LOCK)
 **Student:** Madhava (BTech CSE 2026) | **GitHub Repo:** `madhavamuraliprof-work/linux-architect-lab`  
-**Current Position:** **Deep Mastery Phase — Pillar 1 (`Deep Networking & DNS`)**  
-**Core Rule:** No Rushing • Understand "WHY" & "HOW" In-Depth • 10-Year-Old Analogies + Interview Precision ✅
+**Status:** **LOCKED FOR 30 DAYS 🔒** (No more roadmap edits—only execution & interview prep!)
 
 ---
 
-## 🔄 WEEKLY REALITY & PERFORMANCE AUDIT PROTOCOL
-* **Trigger:** Every week (or after completing each Deep Pillar), Madhava says **"Weekly Check"**.
-* **Action:** Live web audit of 2026 Reddit (`r/devopsjobs`, `r/DevOpsKerala`), Quora, and Kerala/Remote job market + evaluating Madhava's deep conceptual retention.
+## 🟢 PHASE 1: FOUNDATIONS & 4 IN-DEPTH PILLARS — **[100% COMPLETE ✅]**
+- [x] **Levels 1–13:** Linux, Logs, Permissions, Git, LVM, Bash/Python, Systemd, `lsof`/`strace`, Networking/`ufw`, Nginx HTTPS, PostgreSQL, Docker/Compose, Ansible, Prometheus, AWS CLI, Terraform.
+- [x] **4 In-Depth Pillars:** Deep Networking/DNS, Deep Linux Internals, Deep Docker Architecture, Deep Git & CI/CD.
 
 ---
 
-## 🟢 STAGE 1: HANDS-ON EXPOSURE (Levels 1 – 13 + Trivy) — **[COMPLETE ✅]**
-- [x] Completed initial hands-on labs across Linux, Permissions, Git, LVM, Bash/Python, Systemd, `lsof`/`strace`, `ufw`/SSH, Nginx HTTPS, PostgreSQL, Docker, Ansible, Prometheus, AWS CLI, Terraform, and `Trivy` CVE patching.
+## 🟠 PHASE 2: THE 2 FLAGSHIP PORTFOLIO PROJECTS — **[IN PROGRESS 🟠]**
+- [🟠] **Flagship Project 1 (`flagship-production-stack`):**
+  - Python API (`app.py`) + PostgreSQL Database (`Docker Compose`) + `Trivy` Clean Scan (`0 CVEs`) + `Nginx` HTTPS Reverse Proxy + Architecture Diagram in `README.md`.
+- [ ] **Flagship Project 2 (Live AWS Cloud Deployment):**
+  - Deploy stack onto real **AWS Free-Tier EC2** with Security Groups, IAM Least Privilege, and **GitHub Actions CI/CD** so recruiters can open a live URL.
 
 ---
 
-## 🟣 STAGE 1.5: THE 4 IN-DEPTH ENGINEERING PILLARS (Current Focus — *Before Building Projects!*)
-*To pass real technical interviews with 101% confidence, master the internals behind the tools:*
-- [🟠] **Pillar 1: Deep Networking & DNS**
-  - TCP vs UDP, TCP 3-Way Handshake (`SYN`, `SYN-ACK`, `ACK`).
-  - HTTP Status Codes (`200`, `301`, `400`, `401`, `403`, `404`, `500`, `502`, `503`).
-  - DNS Records (`A`, `AAAA`, `CNAME`, `MX`, `TXT`, `NS`) & `/etc/hosts` vs `/etc/resolv.conf`.
-  - Subnetting (`/24`), Private vs Public IPs, and `ss`/`tcpdump` packet inspection.
-- [ ] **Pillar 2: Deep Linux Internals**
-  - Process Signals (`SIGTERM 15` vs `SIGKILL 9` vs `SIGHUP 1`).
-  - Inodes, Hard Links vs Soft Links, and File Descriptors (`lsof +L1`).
-  - Memory Management (RAM, Page Cache, Swap, OOM Killer `137`).
-  - Systemd Unit Anatomy (`[Unit]`, `[Service]`, `[Install]`, `Restart=always`).
-- [ ] **Pillar 3: Deep Docker Architecture**
-  - Image Layers, Union Filesystem (`overlay2`), and Build Caching.
-  - Docker Networking (`bridge` vs `host` vs `none` & container DNS resolution).
-  - Storage (`Named Volumes` vs `Bind Mounts`) & Non-Root Container Security.
-- [ ] **Pillar 4: Deep Git & CI/CD Internals**
-  - `git merge` vs `git rebase`, `git reset` vs `git revert`, and `.gitignore` tracking.
-  - GitHub Actions architecture (`Workflows`, `Jobs`, `Steps`, `Runners`, `Secrets`).
-
----
-
-## 🔴 STAGE 2: THE 2 FLAGSHIP PORTFOLIO PROJECTS (*Unlocked After All 4 Deep Pillars!*)
-- [ ] **Flagship Project 1 (`flagship-production-stack`):** Python FastAPI + PostgreSQL + Docker Compose + Trivy Clean Scan + Nginx HTTPS Reverse Proxy.
-- [ ] **Flagship Project 2 (Live AWS Cloud Deployment):** Deploy onto AWS Free-Tier EC2 with Security Groups, IAM Least Privilege, and CI/CD.
-
----
-
-## 🟡 STAGE 3: KUBERNETES (`k3s`) & AI INFRASTRUCTURE CAPSTONE
-- [ ] Kubernetes Core (`Pods`, `Deployments`, `Services`, Self-Healing) + Local/Cloud AI API Stack.
+## 🔵 PHASE 3: TOP 1% HIRING ACCELERATOR (No Meetups Needed!)
+- [ ] **Incident Postmortem Docs:** Document 4 real Chaos Labs (`502`, `OOMKilled 137`, `lsof +L1`, `Broken DNS`) professionally on GitHub.
+- [ ] **1-Page ATS Resume + LinkedIn Proof-of-Work:** Build a crisp 1-page resume with live GitHub/AWS links + share 2 troubleshooting posts on LinkedIn.
+- [ ] **3 Mock Technical Interviews:** Practice Linux, Networking, Docker, and Troubleshooting scenarios live before applying to **Infopark / Technopark / Remote** roles.
