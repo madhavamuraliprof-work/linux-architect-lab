@@ -1,31 +1,42 @@
-# 🏛️ THE STACKED LINUX, CLOUD & AI INFRASTRUCTURE BLUEPRINT (v11.0 — 2026 Edition)
+# 🏛️ THE STACKED LINUX, CLOUD & AI INFRASTRUCTURE BLUEPRINT (v12.1 — 2026 Edition)
 **Student:** Madhava (BTech CSE 2026) | **GitHub Repo:** `madhavamuraliprof-work/linux-architect-lab`  
-**Current Position:** **Stage 1 COMPLETE (100% ✅)** | **Next:** Confidence Mini-Drill ➔ **Stage 2 (Trivy Security + Kubernetes)**
+**Current Position:** **Stage 2 — Upgrade B (`k3s` Kubernetes)** | **Lifestyle Fit:** 100% Self-Paced, Home-Based Build & Learn (No Meetups Required ✅)
+
+---
+
+## 🔄 WEEKLY REALITY & PERFORMANCE AUDIT PROTOCOL (MANDATORY)
+* **Trigger:** Every week (or after completing a major module), Madhava says **"Weekly Check"**.
+* **AI Mentor Action:**
+  1. Perform a **Live Real-Time Web Search** across 2026 Reddit (`r/devopsjobs`, `r/DevOpsKerala`), Quora, and Kerala/Remote job boards (`Technopark`, `Infopark`, `LinkedIn`) to verify current fresher hiring demands.
+  2. Evaluate Madhava's **current understanding, memory retention, hands-on speed, and comfort level**.
+  3. Dynamically **adjust, simplify, or upgrade** the roadmap and projects so he stays on the highest-ROI, lowest-stress path.
+* **Visibility Without Meetups:** Replace offline meetups with **Public GitHub Proof-of-Work**, **Live AWS Demo Links**, and **short LinkedIn Troubleshooting Posts** based on his Chaos Labs.
 
 ---
 
 ## 🟢 STAGE 1: THE CORE FOUNDATION (Levels 1 – 13) — **[100% COMPLETE ✅]**
-- [x] **Level 1: The File Explorer** — Filesystems, permissions, symlinks (`ln -s`), Broken Symlink Chaos Lab.
-- [x] **Level 2: The Text Detective** — `cat`, `wc -l`, `head`, `tail`, `grep -iE`, `find`, Hidden File Chaos Lab.
-- [x] **Level 3: The Data Plumber** — Streams, pipes (`|`), `cut`, `awk`, `sed -E`, `sort`, `uniq`, Security Audit Chaos Lab.
-- [x] **Level 4: The Security Guard** — Users, groups, `chmod` (`600` & `2770` SetGID), `chown`, `setfacl`, `chage`, `sudo`, Vault Chaos Lab.
-- [x] **Bonus Module: Git & GitHub Mastery** — `branch`, `switch`, `diff`, `merge`, `.gitignore`, `rm --cached`, Public Portfolio Repo.
-- [x] **Level 5: The Disk Mechanic** — `fdisk`, `mkfs.ext4`, `/etc/fstab`, LVM live storage resizing, Chaos Lab 5.
-- [x] **Level 6: The Robot Maker** — Bash (`set -euo pipefail`), Python (`disk_guard.py`), `tar`, `sha256sum`, `crontab`, Chaos Lab 6.
-- [x] **Level 7: The Engine Master** — `systemctl`, `journalctl`, `sysctl`, SELinux/AppArmor, Self-Healing Service, GRUB2 Chaos Lab.
-- [x] **Level 8: The Deep Doctor** — `ps aux`, `top`, `free -h`, `vmstat`, `lsof +L1` (Ghost Disk Full), `strace`.
-- [x] **Level 9: The Fortress Guard** — `ip`, `ss`, `tcpdump`, `ufw`, `ed25519` SSH hardening, `server_audit.sh`, Firewall Chaos Lab.
-- [x] **Level 10: The Web & Database Builder** — `Nginx` HTTPS Reverse Proxy (`OpenSSL`), `PostgreSQL`, `502 Bad Gateway` Chaos Lab.
-- [x] **Level 11: The Box Packer** — `Docker`, `Dockerfile`, `Docker Compose`, Volumes, `OOMKilled (137)` Chaos Lab.
-- [x] **Level 12: The Fleet Commander, Cloud & IaC** — `Ansible`, `Prometheus`, `AWS CLI`, `GitHub Actions`, `Terraform` Drift Chaos Lab.
-- [x] **Level 13: The Grand Finale** — 15-Minute Multi-Layer Break-Fix Grand Challenge + GitHub Portfolio & Pocket Cheat Sheets.
+- [x] **Levels 1–5:** Linux Filesystems, Log Parsing (`awk`/`sed`/`grep`), Permissions/ACLs, Git/GitHub, LVM Storage.
+- [x] **Levels 6–8:** Bash & Python Automation, Systemd Self-Healing, GRUB2 Recovery, `lsof +L1` & `strace` Debugging.
+- [x] **Levels 9–10:** Networking (`ip`/`ss`/`tcpdump`), `ufw`, SSH Hardening, `Nginx` HTTPS Reverse Proxy, `PostgreSQL`, `502 Bad Gateway` Chaos Lab.
+- [x] **Levels 11–13:** `Docker`, `Docker Compose`, `OOMKilled (137)` Chaos Lab, `Ansible`, `Prometheus`, `AWS CLI`, `Terraform` Drift Chaos Lab, 15-Min Grand Finale.
 
 ---
 
-## 🟡 STAGE 2: THE SRE & DEVSECOPS MULTIPLIER (+2 Weeks — *Up Next*)
-- [ ] **Upgrade A (Container Security):** Scan Docker images with **`Trivy`** and enforce non-root container users.
-- [ ] **Upgrade B (Kubernetes Core):** Deploy containerized apps onto local **`k3s` / `minikube`** (Pods, Deployments, Services, `CrashLoopBackOff` fix).
-- [ ] **Upgrade C (AWS FinOps & IAM):** Add **AWS Budgets** cost alerts and strict **IAM Least Privilege** policies to Terraform.
+## 🟡 STAGE 2: THE SRE & DEVSECOPS MULTIPLIER — **[IN PROGRESS 🟠]**
+- [x] **Upgrade A (Container Security):** Scanned `my-web:v1` with **`Trivy`**, patched 6 `HIGH` CVEs (`libxml2`), and verified `my-web:v2` (`0 Vulnerabilities`).
+- [🟠] **Upgrade B (Kubernetes Core — `k3s`):** Deploy multi-replica Pods (`--replicas=3`), test Pod Self-Healing, and expose Services via `kubectl`.
+- [ ] **Upgrade C (AWS FinOps & IAM):** Set up Free-Tier **AWS Budgets** cost alerts and strict **IAM Least Privilege** policies in Terraform.
 
-## 🔴 STAGE 3: THE AI INFRASTRUCTURE CAPSTONE (+2 Weeks — *Final Tier*)
-- [ ] **Capstone Upgrade:** Deploy a containerized **Open-Source LLM (`Ollama`) + `Python FastAPI` + `PostgreSQL`** behind an **Nginx HTTPS Reverse Proxy with Rate Limiting**, scanned by **Trivy**, and monitored via **Grafana**.
+---
+
+## 🔴 STAGE 3: THE 2 FLAGSHIP PORTFOLIO PROJECTS (To Stand Out Without Meetups!)
+- [ ] **Flagship Project 1 (The Production Web & AI Stack):** A containerized **Python FastAPI + PostgreSQL + Local/Cloud AI** stack, scanned clean by **Trivy**, protected behind **Nginx HTTPS Reverse Proxy + Rate Limiting**, and monitored by **Prometheus**.
+- [ ] **Flagship Project 2 (Live AWS Cloud Deployment):** Deploy your containerized stack onto a real **AWS Free-Tier EC2** server with **Security Groups** and **GitHub Actions CI/CD** so recruiters can test a live URL directly from your resume!
+
+---
+
+## 🎯 TARGET JOB ROLES TO APPLY FOR (Kerala / India / Remote)
+1. **Linux System Administrator**
+2. **Cloud Support Associate (AWS)**
+3. **Junior DevOps / Site Reliability Engineer (SRE)**
+4. **Infrastructure / NOC Engineer**
