@@ -1,25 +1,17 @@
-# 🚀 Flagship Project 1: Production Containerized Web & Database Stack
-**Architect:** Madhava (BTech CSE 2026) | **Status:** LIVE & Security Hardened ✅
+# Containerized Python API + PostgreSQL Stack
 
-## 🏗️ System Architecture Diagram
-```text
-[ Client / Browser ]
-         │  (HTTPS / Port 443 + OpenSSL TLS)
-         ▼
-[ Nginx Reverse Proxy ]  <-- Terminates SSL & forwards traffic
-         │  (HTTP / Port 8000)
-         ▼
-[ Docker Compose Bridge Network ]
-   ├──► [ flagship-api (Python 3.12 Alpine) ]  <-- Patched & Trivy Hardened
-   │           │  (Embedded Container DNS: DB_HOST=flagship-db)
-   │           ▼
-   └──► [ flagship-db (PostgreSQL 16 Alpine) ]
-               │
-               ▼
-        [ Named Volume: pgdata ]  <-- Persistent Storage
+A local 3-tier setup running an HTTP API behind an Nginx HTTPS reverse proxy, backed by a PostgreSQL database.
+
+## Request Flow
+Client (HTTPS :443) -> Nginx Reverse Proxy -> Python API (:8000) -> PostgreSQL (:5432, pgdata volume)
+
+## Components
+- **Nginx:** Handles TLS termination on port 443 using a self-signed certificate and forwards requests to port 8000.
+- **Python API (`app.py`):** Connects to PostgreSQL using `psycopg2` and logs each request to a `visits` table.
+- **PostgreSQL (`postgres:16-alpine`):** Stores visit counts persistently in a Docker named volume (`pgdata`).
+
+## How to Run
+```bash
+docker compose up -d --build
+curl -k https://madhava.local
 ```
-
-## 🛠️ Key Engineering Features Implemented
-- **Zero-Downtime Reverse Proxy:** Configured `Nginx` over HTTPS (`Port 443`) forwarding requests cleanly to upstream containerized services.
-- **Multi-Container Orchestration:** Defined isolated bridge networking, restart policies (`unless-stopped`), and persistent `pgdata` volumes using `Docker Compose`.
-- **DevSecOps Hardening:** Built minimal `python:3.12-alpine` images with `apk upgrade --no-cache` to eliminate `HIGH`/`CRITICAL` CVEs.
