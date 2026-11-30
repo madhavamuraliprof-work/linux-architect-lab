@@ -1,42 +1,35 @@
-# 🏛️ THE STACKED LINUX, CLOUD & AI INFRASTRUCTURE BLUEPRINT (v12.1 — 2026 Edition)
+# 🏛️ THE STACKED LINUX, CLOUD & AI INFRASTRUCTURE BLUEPRINT (v13.0 — Deep Mastery Edition)
 **Student:** Madhava (BTech CSE 2026) | **GitHub Repo:** `madhavamuraliprof-work/linux-architect-lab`  
-**Current Position:** **Stage 2 — Upgrade B (`k3s` Kubernetes)** | **Lifestyle Fit:** 100% Self-Paced, Home-Based Build & Learn (No Meetups Required ✅)
+**Current Position:** **Core Foundations Deep Dive — Module A (`DNS & Networking`)**  
+**Rule:** 1 Small Command at a Time • 10-Year-Old Explanations • No Rushing • Weekly Reality Check ✅
 
 ---
 
-## 🔄 WEEKLY REALITY & PERFORMANCE AUDIT PROTOCOL (MANDATORY)
-* **Trigger:** Every week (or after completing a major module), Madhava says **"Weekly Check"**.
-* **AI Mentor Action:**
-  1. Perform a **Live Real-Time Web Search** across 2026 Reddit (`r/devopsjobs`, `r/DevOpsKerala`), Quora, and Kerala/Remote job boards (`Technopark`, `Infopark`, `LinkedIn`) to verify current fresher hiring demands.
-  2. Evaluate Madhava's **current understanding, memory retention, hands-on speed, and comfort level**.
-  3. Dynamically **adjust, simplify, or upgrade** the roadmap and projects so he stays on the highest-ROI, lowest-stress path.
-* **Visibility Without Meetups:** Replace offline meetups with **Public GitHub Proof-of-Work**, **Live AWS Demo Links**, and **short LinkedIn Troubleshooting Posts** based on his Chaos Labs.
+## 🔄 WEEKLY REALITY & PERFORMANCE AUDIT PROTOCOL
+* **Trigger:** Every week (or after each module), Madhava says **"Weekly Check"**.
+* **Action:** Live web check of 2026 Reddit/Quora/Kerala (`Infopark`/`Technopark`) fresher hiring trends + evaluating Madhava's confidence and hands-on retention.
+* **Home-Based Visibility (No Meetups Required):** Build 2 complete End-to-End projects + Live AWS Demo URL + short LinkedIn troubleshooting posts.
 
 ---
 
 ## 🟢 STAGE 1: THE CORE FOUNDATION (Levels 1 – 13) — **[100% COMPLETE ✅]**
-- [x] **Levels 1–5:** Linux Filesystems, Log Parsing (`awk`/`sed`/`grep`), Permissions/ACLs, Git/GitHub, LVM Storage.
-- [x] **Levels 6–8:** Bash & Python Automation, Systemd Self-Healing, GRUB2 Recovery, `lsof +L1` & `strace` Debugging.
-- [x] **Levels 9–10:** Networking (`ip`/`ss`/`tcpdump`), `ufw`, SSH Hardening, `Nginx` HTTPS Reverse Proxy, `PostgreSQL`, `502 Bad Gateway` Chaos Lab.
-- [x] **Levels 11–13:** `Docker`, `Docker Compose`, `OOMKilled (137)` Chaos Lab, `Ansible`, `Prometheus`, `AWS CLI`, `Terraform` Drift Chaos Lab, 15-Min Grand Finale.
+- [x] **Levels 1–13:** Linux Filesystems, Log Parsing, Permissions/ACLs, Git Basics, LVM, Bash/Python, Systemd/GRUB2, `lsof`/`strace`, `ufw`/SSH, Nginx HTTPS, PostgreSQL, Docker/Compose, Ansible, Prometheus, AWS CLI, Terraform, 15-Min Grand Finale, & `Trivy` Security Patching (`0 Vulnerabilities`).
 
 ---
 
-## 🟡 STAGE 2: THE SRE & DEVSECOPS MULTIPLIER — **[IN PROGRESS 🟠]**
-- [x] **Upgrade A (Container Security):** Scanned `my-web:v1` with **`Trivy`**, patched 6 `HIGH` CVEs (`libxml2`), and verified `my-web:v2` (`0 Vulnerabilities`).
-- [🟠] **Upgrade B (Kubernetes Core — `k3s`):** Deploy multi-replica Pods (`--replicas=3`), test Pod Self-Healing, and expose Services via `kubectl`.
-- [ ] **Upgrade C (AWS FinOps & IAM):** Set up Free-Tier **AWS Budgets** cost alerts and strict **IAM Least Privilege** policies in Terraform.
+## 🔵 STAGE 1.5: CORE FOUNDATIONS DEEP DIVE (Current Focus — *Paused K8s to Master Basics!*)
+- [🟠] **Module A: DNS & Networking Deep Dive** (`/etc/hosts`, `dig`/`nslookup`, `ip r`, `ss -tuln`, `traceroute`, how a URL becomes an IP).
+- [ ] **Module B: Git & Branching Mastery** (Feature branches, `git pull`, intentionally creating & resolving a Merge Conflict).
+- [ ] **Module C: GitHub Actions CI/CD Live Pipeline** (Fixing workflow scope & seeing green ✅ checks run live on GitHub).
 
 ---
 
-## 🔴 STAGE 3: THE 2 FLAGSHIP PORTFOLIO PROJECTS (To Stand Out Without Meetups!)
-- [ ] **Flagship Project 1 (The Production Web & AI Stack):** A containerized **Python FastAPI + PostgreSQL + Local/Cloud AI** stack, scanned clean by **Trivy**, protected behind **Nginx HTTPS Reverse Proxy + Rate Limiting**, and monitored by **Prometheus**.
-- [ ] **Flagship Project 2 (Live AWS Cloud Deployment):** Deploy your containerized stack onto a real **AWS Free-Tier EC2** server with **Security Groups** and **GitHub Actions CI/CD** so recruiters can test a live URL directly from your resume!
+## 🔴 STAGE 2: THE 2 FLAGSHIP PORTFOLIO PROJECTS (Active & Never Abandoned! 🚀)
+- [ ] **Flagship Project 1 (Complete Local Production Stack):** Combine **Python FastAPI + PostgreSQL + Docker Compose + Trivy Clean Scan + Nginx HTTPS Reverse Proxy** into one unified, documented project.
+- [ ] **Flagship Project 2 (Live AWS Cloud Deployment):** Deploy your stack onto a real **AWS Free-Tier EC2** server with **Security Groups** and **GitHub Actions CI/CD** so recruiters can test a live URL from your resume.
 
 ---
 
-## 🎯 TARGET JOB ROLES TO APPLY FOR (Kerala / India / Remote)
-1. **Linux System Administrator**
-2. **Cloud Support Associate (AWS)**
-3. **Junior DevOps / Site Reliability Engineer (SRE)**
-4. **Infrastructure / NOC Engineer**
+## 🟡 STAGE 3: KUBERNETES (`k3s`) & AI INFRASTRUCTURE CAPSTONE (*Unlocked After Flagship Projects*)
+- [ ] **Kubernetes Core (`k3s`):** Multi-replica Deployments, Pod Self-Healing, Services.
+- [ ] **AI Infrastructure Upgrade:** Add open-source LLM (`Ollama`) + Rate Limiting + Prometheus monitoring to your stack.
