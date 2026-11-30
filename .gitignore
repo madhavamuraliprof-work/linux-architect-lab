@@ -2,6 +2,12 @@ error.logs
 secrets.txt
 *.img
 *.tar.gz
+.env
+*.env
+*.sha256
+*.log
+*.pem
+*.key
 
 .terraform/
 *.tfstate*
