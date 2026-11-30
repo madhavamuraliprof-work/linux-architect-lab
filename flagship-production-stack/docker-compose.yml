@@ -1,0 +1,25 @@
+services:
+  api:
+    image: madhava-flagship:v1
+    container_name: flagship-api
+    ports:
+      - "8000:8000"
+    environment:
+      - DB_HOST=flagship-db
+    depends_on:
+      - db
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    container_name: flagship-db
+    environment:
+      - POSTGRES_USER=architect
+      - POSTGRES_PASSWORD=securepass
+      - POSTGRES_DB=flagship_db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  pgdata:
