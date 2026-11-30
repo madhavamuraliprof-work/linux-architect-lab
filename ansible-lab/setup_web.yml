@@ -1,0 +1,7 @@
+- name: Configure Web Server Automatically
+  hosts: my_servers
+  tasks:
+    - name: Create automated welcome file
+      copy:
+        content: "🤖 Deployed automatically by Madhava's Ansible Playbook!"
+        dest: /tmp/ansible_test.txt
