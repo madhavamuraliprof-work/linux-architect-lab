@@ -2,3 +2,7 @@ error.logs
 secrets.txt
 *.img
 *.tar.gz
+
+.terraform/
+*.tfstate*
+backend/
