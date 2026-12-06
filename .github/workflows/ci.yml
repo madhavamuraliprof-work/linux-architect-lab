@@ -1,0 +1,16 @@
+name: SRE Script Syntax Check
+
+on: [push]
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Check Bash script syntax
+        run: bash -n 01-linux-bash/*.sh 02-networking-nginx/*.sh
+
+      - name: Check Python script syntax
+        run: python3 -m py_compile 01-linux-bash/*.py 02-networking-nginx/*.py 03-docker-stack/*.py
