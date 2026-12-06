@@ -1,0 +1,14 @@
+---
+- name: Install and start Nginx web server
+  hosts: webservers
+  become: yes
+  tasks:
+    - name: Install Nginx package
+      apt:
+        name: nginx
+        state: present
+
+    - name: Ensure Nginx service is running
+      service:
+        name: nginx
+        state: started
