@@ -14,3 +14,7 @@
 - **Symptom:** `log_check.sh` reported `File Exist` even when an invalid filename was passed.
 - **Diagnosis:** Identified `-f=$1` was evaluated as a non-empty string instead of a file-existence test.
 - **Fix:** Corrected syntax to `if [ ! -f "$1" ]; then` and wrapped `grep` execution inside the `else` block with `exit 1` on missing files.
+
+## Cloud Lab Validation: Live Kubernetes Self-Healing Verification (Killercoda)
+- **Action:** Cloned `linux-architect-lab` onto a live cloud Kubernetes controlplane and applied `03-docker-stack/k8s-deployment.yaml` (`replicas: 2`).
+- **Verification:** Confirmed `madhava-web` deployment reached `2/2 AVAILABLE` (`Running`). Manually deleted pod `madhava-web-6bd858c6f9-7z7v7` and observed Kubernetes ReplicaSet automatically recreate replacement pod `madhava-web-6bd858c6f9-d2cjt` (`1/1 Running`) within 1 second.
