@@ -1,2 +1,5 @@
-FROM nginx:1.27-alpine
-COPY index.html /usr/share/nginx/html/index.html
+FROM python:3.12-alpine
+RUN pip install --no-cache-dir psycopg2-binary
+COPY app.py /app.py
+CMD ["python3", "/app.py"]
+
