@@ -1,9 +1,9 @@
-name: SRE Script Syntax Check
+name: SRE Script & Container Security CI
 
 on: [push]
 
 jobs:
-  syntax-check:
+  ci-security-check:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -14,3 +14,15 @@ jobs:
 
       - name: Check Python script syntax
         run: python3 -m py_compile 01-linux-bash/*.py 02-networking-nginx/*.py 03-docker-stack/*.py
+
+      - name: Build Docker image
+        run: docker build -t madhava-app:ci ./03-docker-stack
+
+      - name: Run Trivy vulnerability scanner
+        uses: aquasecurity/trivy-action@master
+        with:
+          image-ref: 'madhava-app:ci'
+          format: 'table'
+          exit-code: '0'
+          severity: 'CRITICAL,HIGH'
+
