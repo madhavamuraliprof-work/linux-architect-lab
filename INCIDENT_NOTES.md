@@ -18,3 +18,7 @@
 ## Cloud Lab Validation: Live Kubernetes Self-Healing Verification (Killercoda)
 - **Action:** Cloned `linux-architect-lab` onto a live cloud Kubernetes controlplane and applied `03-docker-stack/k8s-deployment.yaml` (`replicas: 2`).
 - **Verification:** Confirmed `madhava-web` deployment reached `2/2 AVAILABLE` (`Running`). Manually deleted pod `madhava-web-6bd858c6f9-7z7v7` and observed Kubernetes ReplicaSet automatically recreate replacement pod `madhava-web-6bd858c6f9-d2cjt` (`1/1 Running`) within 1 second.
+
+## Cloud Lab Validation: Live Observability & Auto-Recovery Verification
+- **Action:** Deployed multi-container stack (`web`, `db`, `prometheus`, `grafana`) on Killercoda cloud and built self-healing watchdog `03-docker-stack/auto_recover.py`.
+- **Verification:** Confirmed live metrics visualization on Grafana (`Port 3000`) and verified automated container restart (`subprocess.run`) with incident logging (`recovery.log`) upon HTTP endpoint failure.
